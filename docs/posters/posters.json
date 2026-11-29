@@ -11,13 +11,63 @@
       "title": "Kopia telefonu, *której nikt nie przeczyta*",
       "lead": "Zdjęcia, SMS-y, kontakty i muzyka trafiają na Twój NAS, serwer albo dysk USB – zaszyfrowane w telefonie, zanim opuszczą urządzenie.",
       "shots": [
-        { "src": "../screenshots/android/01-start.png", "caption": "Zadania" },
-        { "src": "../screenshots/android/02-zadanie.png", "caption": "Co kopiować" },
-        { "src": "../screenshots/android/03-kopie.png", "caption": "Wersje" },
-        { "src": "../screenshots/android/04-przywracanie.png", "caption": "Przywracanie" }
+        {
+          "src": "../screenshots/android/01-start.png",
+          "caption": "Zadania"
+        },
+        {
+          "src": "../screenshots/android/02-zadanie.png",
+          "caption": "Co kopiować"
+        },
+        {
+          "src": "../screenshots/android/03-kopie.png",
+          "caption": "Wersje"
+        },
+        {
+          "src": "../screenshots/android/04-przywracanie.png",
+          "caption": "Przywracanie"
+        }
       ],
-      "features": ["SMB, SFTP, WebDAV i USB", "AES-256-GCM w telefonie", "deduplikacja", "harmonogram z warunkami", "Wake-on-LAN", "przywracanie pojedynczych plików"],
-      "meta": "Android 10 lub nowszy"
+      "features": [
+        "SMB, SFTP, WebDAV i USB",
+        "AES-256-GCM w telefonie",
+        "deduplikacja",
+        "harmonogram z warunkami",
+        "Wake-on-LAN",
+        "przywracanie pojedynczych plików"
+      ],
+      "meta": "Android 10 lub nowszy",
+      "en": {
+        "file": "android-en.png",
+        "title": "A phone backup *no one else can read*",
+        "lead": "Photos, texts, contacts and music go to your NAS, server or USB drive – encrypted on the phone before they leave the device.",
+        "features": [
+          "SMB, SFTP, WebDAV and USB",
+          "AES-256-GCM on the phone",
+          "deduplication",
+          "schedule with conditions",
+          "Wake-on-LAN",
+          "restoring single files"
+        ],
+        "meta": "Android 10 or newer",
+        "shots": [
+          {
+            "caption": "Jobs"
+          },
+          {
+            "caption": "What to back up"
+          },
+          {
+            "caption": "Versions"
+          },
+          {
+            "caption": "Restore"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "en": {
+    "label": "encrypted phone backups on your home network"
+  }
 }
