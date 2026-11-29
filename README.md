@@ -1,14 +1,27 @@
-# OpenSync
+<!-- header:start -->
+<h1 align="center">OpenSync</h1>
 
-<!-- posters:start -->
 <p align="center">
-  <img src="docs/posters/android.png" alt="OpenSync – Android" width="460">
+  <a href="https://redzikowski.com/portfolio/opensync"><img src="docs/readme/icon.png" alt="OpenSync" width="128" height="128"></a>
 </p>
 
-<p align="center"><a href="https://redzikowski.com/portfolio/opensync">redzikowski.com/portfolio/opensync</a></p>
-<!-- posters:end -->
+<p align="center">
+  <strong>Szyfrowane kopie telefonu na domowym NAS-ie, serwerze albo dysku USB. Serwer nie widzi nawet nazw plików.</strong><br>
+  <em>Encrypted phone backups to your home NAS, server or USB drive. The server never even sees file names.</em>
+</p>
 
-<img src="artwork/app-icon.png" alt="OpenSync" width="128" />
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/opensync"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/OpenSync?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Android 10+" src="https://img.shields.io/badge/Android-10%2B-34A853">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="Zadanie kopii po udanej synchronizacji z NAS-em" width="260">
+  <img src="docs/readme/screenshot-2.webp" alt="Lista kopii z weryfikacją i porządkowaniem" width="260">
+  <img src="docs/readme/screenshot-3.webp" alt="OpenSync – Co kopiować (Android)" width="260">
+</p>
+<!-- header:end -->
 
 **Szyfrowane kopie zapasowe telefonu w sieci domowej.** Interfejs jest czarno-biały, w stylu OpenPDF, bez reklam i śledzenia. Telefon szyfruje dane, zanim wyśle je na NAS, serwer albo dysk USB. Kolejne kopie wysyłają tylko zmiany, a liczbę przechowywanych wersji ustalasz sam.
 
@@ -129,3 +142,13 @@ Wymagane są JDK 17 i Android SDK (compileSdk 36). Wydanie powstaje na GitHub Ac
 ## Licencja
 
 MIT – zobacz [LICENSE](LICENSE).
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/android.png" alt="OpenSync – Android" width="460">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/opensync">redzikowski.com/portfolio/opensync</a></p>
+<!-- posters:end -->
