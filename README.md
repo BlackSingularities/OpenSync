@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://redzikowski.com/portfolio/opensync"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/OpenSync?label=download&color=fe7d37&filter=v*"></a>
   <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <a href="https://paypal.me/AdamRedzikowski"><img alt="support PayPal" src="https://img.shields.io/badge/support-PayPal-0070ba"></a>
   <img alt="Android 10+" src="https://img.shields.io/badge/Android-10%2B-34A853">
 </p>
 
